@@ -1,4 +1,4 @@
-local checkUrl = "https://raw.githubusercontent.com/AdmBoostScripts/BoostScript/main/status.txt"
+local checkUrl = "https://github.com/AdmBoostScripts/AdmBoostScript/blob/main/status.txt"
 local protectedScript = "https://raw.githubusercontent.com/montesalondan2015-blip/Script.lua/refs/heads/main/Main.lua"
 local cacheBuster = tostring(os.time()) .. tostring(math.random(1000, 9999))
 local urlWithCache = checkUrl .. "?t=" .. cacheBuster
